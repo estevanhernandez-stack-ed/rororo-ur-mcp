@@ -2,6 +2,18 @@
 
 All notable changes to RoRoRo Ur MCP are documented here. Format roughly follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning follows [SemVer](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- **Icon corners.** `icon.png` had been flattened to RGB, so the rounded tile sat on white square
+  corners. The corners are transparent again.
+
+### Changed
+
+- **`icon.png` is a release asset.** Each release attaches it beside `manifest.json`, so RoRoRo
+  Ur Plug can show Ur MCP's icon on its card (#14).
+
 ## 0.5.0 — 2026-10-25
 
 ### Added
