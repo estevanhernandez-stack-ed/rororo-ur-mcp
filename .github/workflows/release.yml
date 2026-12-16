@@ -35,6 +35,8 @@ jobs:
             artifacts/manifest.json
             artifacts/manifest.sha256
             artifacts/plugin.zip
+            # Published so Ur Plug can show this plugin's icon on its card (issue #14).
+            icon.png
           prerelease: ${{ contains(github.ref_name, 'rc') || contains(github.ref_name, 'beta') }}
           generate_release_notes: true
           draft: false
